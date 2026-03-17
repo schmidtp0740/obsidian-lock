@@ -1,0 +1,19 @@
+# Build output
+obsidian-lock
+dist/
+
+# Config with local paths (optional — you may want to commit this)
+# .obsidian-lock.yaml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Go
+vendor/
